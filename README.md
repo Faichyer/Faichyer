@@ -71,7 +71,8 @@
   media="(prefers-color-scheme: dark)" srcset="./assets/motdle-dark.svg"><img
   src="./assets/motdle.svg" width="36.36%" align="top" alt="Motdle, TypeScript, 2023"></picture
 ></a
-><img src="./assets/blank.svg" width="36.36%" align="top" alt=""><a href="https://github.com/Faichyer/Melyr"><picture><source
+><picture><img src="./assets/blank.svg" width="36.36%" align="top" alt=""></picture
+><a href="https://github.com/Faichyer/Melyr"><picture><source
   media="(prefers-color-scheme:dark) and (max-width: 543px), (prefers-color-scheme:dark) and (min-width: 768px) and (max-width: 900px)" srcset="./assets/melyr-phone-dark.svg"><source
   media="(max-width: 543px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/melyr-phone.svg"><source
   media="(prefers-color-scheme: dark)" srcset="./assets/melyr-dark.svg"><img

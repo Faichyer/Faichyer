@@ -468,7 +468,7 @@ def readme(year):
         picture(OUT, "activity", "Activity: my GitHub contributions over the last year, one square per day."),
         picture(A, "before", "Before: earlier public projects, from 2016 to now."),
         repo(0, pc[0]), repo(1, pc[1]), repo(2, pc[2]),
-        f'<img src="{A}/blank.svg" width="{pc[0]}" align="top" alt="">', repo(3, pc[1])]
+        f'<picture><img src="{A}/blank.svg" width="{pc[0]}" align="top" alt=""></picture\n>', repo(3, pc[1])]
     # No space between two tags: the images of a row fill exactly the whole width.
     return "<!-- Written by tools/profile.py: change the texts there, then run it. -->\n<p>" + "".join(parts) + "</p>\n"
 
