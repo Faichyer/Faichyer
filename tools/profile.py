@@ -360,6 +360,7 @@ def read_days(answer):
 
 def activity(days):
     total, active, best = sum(d[1] for d in days), sum(d[1] > 0 for d in days), max(days, key=lambda d: d[1])
+    today = days[-1]                                            # the calendar ends on the day of the run
     top = max(best[1], 1)
     months = {}
     for d in days:
@@ -371,9 +372,12 @@ def activity(days):
         big = 13 if m else 18
 
         def day(d, cx, cy):
-            if d[1]:
+            if d == today:                      # red means now, as in the timeline; drawn even at zero
+                s = max(5, side(d[1], big))
+                a.rect(cx - s / 2, cy - s / 2, s, s, "red")
+            elif d[1]:
                 s = side(d[1], big)
-                a.rect(cx - s / 2, cy - s / 2, s, s, "red" if d == best else "ink")
+                a.rect(cx - s / 2, cy - s / 2, s, s, "ink")
 
         y = a.head("Activity")
         size, lh = (22, 30) if m else (30, 38)
@@ -412,10 +416,13 @@ def activity(days):
         ten = 10 ** int(math.log10(max(room, 1)))
         ref = max([k * ten for k in (1, 2, 5) if k * ten <= room] or [0])
         key = [(v, "ink", f"{v:,}", "muted", 400) for v in (ref // 10, ref) if v]
-        key.append((best[1], "red", f"{best[1]:,} on {MONTHS[int(best[0][5:7]) - 1]} {int(best[0][8:])}", "redtext", 600))
+        on = lambda d: f"{d[1]:,} on {MONTHS[int(d[0][5:7]) - 1]} {int(d[0][8:])}"
+        if best[1] and best != today:
+            key.append((best[1], "ink", on(best), "muted", 400))
+        key.append((today[1], "red", on(today), "redtext", 600))
         x = 0 if m else X(4)
         for v, c, s, tc, weight in key:
-            q = side(v, big)
+            q = max(5, side(v, big)) if c == "red" else side(v, big)
             w = q + 8 + width(s, 16, weight)
             if x and x + w > a.w:
                 x, y = 0, y + 28
