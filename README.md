@@ -57,25 +57,25 @@
   media="(prefers-color-scheme:dark) and (max-width: 543px), (prefers-color-scheme:dark) and (min-width: 768px) and (max-width: 900px)" srcset="./assets/pong-en-c-sharp-phone-dark.svg"><source
   media="(max-width: 543px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/pong-en-c-sharp-phone.svg"><source
   media="(prefers-color-scheme: dark)" srcset="./assets/pong-en-c-sharp-dark.svg"><img
-  src="./assets/pong-en-c-sharp.svg" width="36.36%" align="top" alt="Pong-en-C-Sharp, C#, 2016"></picture
+  src="./assets/pong-en-c-sharp.svg" width="33.33%" align="top" alt="Pong-en-C-Sharp, C#, 2016"></picture
 ></a
 ><a href="https://github.com/Faichyer/spotify-react"><picture><source
   media="(prefers-color-scheme:dark) and (max-width: 543px), (prefers-color-scheme:dark) and (min-width: 768px) and (max-width: 900px)" srcset="./assets/spotify-react-phone-dark.svg"><source
   media="(max-width: 543px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/spotify-react-phone.svg"><source
   media="(prefers-color-scheme: dark)" srcset="./assets/spotify-react-dark.svg"><img
-  src="./assets/spotify-react.svg" width="27.27%" align="top" alt="spotify-react, TypeScript, 2020"></picture
+  src="./assets/spotify-react.svg" width="25%" align="top" alt="spotify-react, TypeScript, 2020"></picture
 ></a
 ><a href="https://github.com/Faichyer/Motdle"><picture><source
   media="(prefers-color-scheme:dark) and (max-width: 543px), (prefers-color-scheme:dark) and (min-width: 768px) and (max-width: 900px)" srcset="./assets/motdle-phone-dark.svg"><source
   media="(max-width: 543px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/motdle-phone.svg"><source
   media="(prefers-color-scheme: dark)" srcset="./assets/motdle-dark.svg"><img
-  src="./assets/motdle.svg" width="36.36%" align="top" alt="Motdle, TypeScript, 2023"></picture
+  src="./assets/motdle.svg" width="41.66%" align="top" alt="Motdle, TypeScript, 2023"></picture
 ></a
-><picture><img src="./assets/blank.svg" width="36.36%" align="top" alt=""></picture
+><picture><img src="./assets/blank.svg" width="33.33%" align="top" alt=""></picture
 ><a href="https://github.com/Faichyer/Melyr"><picture><source
   media="(prefers-color-scheme:dark) and (max-width: 543px), (prefers-color-scheme:dark) and (min-width: 768px) and (max-width: 900px)" srcset="./assets/melyr-phone-dark.svg"><source
   media="(max-width: 543px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/melyr-phone.svg"><source
   media="(prefers-color-scheme: dark)" srcset="./assets/melyr-dark.svg"><img
-  src="./assets/melyr.svg" width="27.27%" align="top" alt="Melyr, Dart, 2020"></picture
+  src="./assets/melyr.svg" width="25%" align="top" alt="Melyr, Dart, 2020"></picture
 ></a
 ></p>
